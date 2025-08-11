@@ -18,4 +18,3 @@
 
 *   **Kaggle Competition**: `docs/problem_statement/KAGGLE_COMPETITION.md`
 *   **Submission Plan**: `docs/problem_statement/PROJECT_SUBMISSION.md`
-

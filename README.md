@@ -15,40 +15,49 @@ Transform NCERT history into exciting roleplaying experiences! This interactive 
 - **Global Context**: Connects Indian history with world events
 - **Media Recommendations**: Suggests relevant films, games, and books
 
-## 🚀 Getting Started
+## 🚀 Quick Start
 
-### Prerequisites
+### One Command Startup (Recommended)
 
+**macOS/Linux:**
+```bash
+./start.sh
+```
+
+**Windows:**
+```cmd
+start.bat
+```
+
+**What happens:**
+- Starts Ollama AI service
+- Downloads Gemma 3n model
+- Installs npm packages
+- Opens http://localhost:3001
+
+### Manual Setup
+
+**Prerequisites:**
 - Node.js 18+ 
 - npm or yarn
-- Ollama (for local AI model)
+- Ollama (install from https://ollama.ai)
 
-### Installation
+**Steps:**
+```bash
+# Clone and install
+git clone git@github.com:ajinkyakolhe112/Kaalchakra-Chatbot.git
+cd Kaalchakra-Chatbot
+npm install
 
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd history-study-buddy
-   ```
+# Start Ollama
+ollama serve &
+ollama pull gemma3n:e2b
 
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
+# Start web app
+npm run dev
+```
 
-3. **Set up Ollama (for local AI)**
-   ```bash
-   # Install Ollama from https://ollama.ai
-   ollama pull gemma3n:e2b
-   ```
-
-4. **Start the development server**
-   ```bash
-   npm run dev
-   ```
-
-5. **Open your browser**
-   Navigate to [http://localhost:3001](http://localhost:3001)
+**Open:** http://localhost:3001
 
 ## 🎮 How to Use
 
@@ -90,6 +99,38 @@ This project is designed for the **Google - The Gemma 3n Impact Challenge**, foc
 - **Retention**: Improve knowledge retention through storytelling
 - **Critical Thinking**: Develop decision-making skills through historical scenarios
 - **Global Perspective**: Connect Indian history with world events
+
+## 🔧 Commands
+
+```bash
+# Quick start
+./start.sh                    # macOS/Linux
+start.bat                     # Windows
+
+# Manual commands
+npm run dev                   # Start web app
+npm run build                 # Build for production
+npm run start                 # Start production server
+npm run clean                 # Clean build files
+```
+
+## 🐛 Common Issues
+
+**Port 3001 in use:**
+```bash
+lsof -ti:3001 | xargs kill -9  # macOS/Linux
+```
+
+**Ollama not working:**
+```bash
+ollama serve                    # Start Ollama
+ollama pull gemma3n:e2b        # Download model
+```
+
+**Styles not working:**
+```bash
+npm run clean && npm run build  # Rebuild
+```
 
 ## 🤝 Contributing
 

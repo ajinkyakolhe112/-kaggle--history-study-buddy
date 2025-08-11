@@ -9,7 +9,9 @@
     "start": "next start -p 3001",
     "lint": "next lint",
     "clean": "rm -rf .next tsconfig.tsbuildinfo",
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+    "startup": "./start.sh",
+    "startup:win": "start.bat"
   },
   "dependencies": {
     "next": "15.4.4",

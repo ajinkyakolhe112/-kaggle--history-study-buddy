@@ -7,17 +7,18 @@ This document outlines the organized structure of the History Study Buddy projec
 ### Root Level
 ```
 history-study-buddy/
-├── config/           # Configuration files
 ├── src/             # Source code
-├── public/          # Static assets
-├── scripts/         # Build and utility scripts
 ├── docs/            # Documentation
 ├── ai/              # AI model files
 ├── data/            # Dataset files
-└── node_modules/    # Dependencies
+├── node_modules/    # Dependencies
+├── tailwind.config.js    # Tailwind CSS configuration
+├── postcss.config.js     # PostCSS configuration
+├── next.config.js        # Next.js configuration
+└── tsconfig.json         # TypeScript configuration
 ```
 
-### Configuration Files (`config/`)
+### Configuration Files (Root Level)
 - `tsconfig.json` - TypeScript configuration
 - `tailwind.config.js` - Tailwind CSS configuration
 - `postcss.config.js` - PostCSS configuration
@@ -64,20 +65,20 @@ npm run type-check   # Run TypeScript type checking
 ## 🔧 Configuration
 
 ### TypeScript
-- Configuration: `config/tsconfig.json`
-- Path mapping: `@/*` → `src/*`, `@/config/*` → `config/*`
+- Configuration: `tsconfig.json` (root level)
+- Path mapping: `@/*` → `src/*`
 
 ### Tailwind CSS
-- Configuration: `config/tailwind.config.js`
-- Content paths updated for new structure
+- Configuration: `tailwind.config.js` (root level)
+- Content paths configured for `src/` directory structure
 
 ### PostCSS
-- Configuration: `config/postcss.config.js`
-- References tailwind config from config directory
+- Configuration: `postcss.config.js` (root level)
+- Automatically references tailwind config
 
 ### Next.js
-- Configuration: `next.config.js`
-- References config files from config directory
+- Configuration: `next.config.js` (root level)
+- All config files are now in the root directory for better compatibility
 
 ## 📝 File Naming Conventions
 
@@ -97,7 +98,7 @@ npm run type-check   # Run TypeScript type checking
 
 ## 📊 Benefits of This Structure
 
-- **Clean Root**: Configuration files organized in dedicated directory
+- **Clean Root**: Configuration files are now in the root directory for better Next.js compatibility
 - **Clear Separation**: Source, config, docs, and data clearly separated
 - **Easy Maintenance**: Related files grouped logically
 - **Scalable**: Structure supports project growth
@@ -106,8 +107,8 @@ npm run type-check   # Run TypeScript type checking
 
 ## 🔄 Migration Notes
 
-- All configuration files moved to `config/` directory
-- Path references updated in all config files
+- All configuration files moved to root directory for better Next.js compatibility
+- Path references updated in all config files to use absolute paths from root
 - Package.json scripts updated for new structure
-- Next.js config created to reference new locations
-- Comprehensive .gitignore added
+- Next.js config simplified and optimized
+- Comprehensive .gitignore maintained

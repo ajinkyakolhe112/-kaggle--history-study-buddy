@@ -1,3 +1,4 @@
+youtube_videos/
 # Dependencies
 node_modules/
 npm-debug.log*
@@ -39,14 +40,7 @@ Thumbs.db
 logs
 *.log
 
-# Runtime data
-pids
-*.pid
-*.seed
-*.pid.lock
 
-# Coverage directory used by tools like istanbul
-coverage/
 
 # Temporary folders
 tmp/

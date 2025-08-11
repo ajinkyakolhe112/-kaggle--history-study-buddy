@@ -1,5 +1,3 @@
-
-
 ### **The History Study Buddy: A Technical Write-up**
 
 [Hugging Face Link](https://huggingface.co/ajinkyakolhe112/gemma-3n-history-study-buddy)
